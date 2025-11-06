@@ -1,0 +1,13 @@
+env/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.vscode/
+instance/
+build/
+dist/
+*.egg-info/
+/*.sqlite3
+*.db
